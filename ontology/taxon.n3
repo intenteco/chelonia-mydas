@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/chelonia-mydas> a eco:HerpetofaunaSpecimen ;
+    dct:title "Green sea turtle" ;
+    dwc:scientificName "Chelonia mydas" ;
+    dwc:vernacularName "Green sea turtle" ;
+    dwc:order "Testudines" ;
+    dwc:family "Cheloniidae" ;
+    eco:bodyPlan "sea_turtle" ;
+    eco:bodyLengthM "1.0"^^xsd:decimal ;
+    eco:adultMassKg "130.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "0.99"^^xsd:decimal ;
+    eco:safeDistanceM "15.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelonia-mydas#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelonia-mydas#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelonia-mydas#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelonia-mydas#socket_inspect> .

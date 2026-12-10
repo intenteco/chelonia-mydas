@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      1.149999976158142,
+      0.3683300018310547,
+      0.9907299876213074
+    ],
+    "bounds_min": [
+      -1.149999976158142,
+      0.0,
+      -0.6611300110816956
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 4.0294671058654785,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.18416500091552734,
+      0.1647999882698059
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 19,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 4.0294671058654785,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 14580,
+    "vertex_count": 7380,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 225344,
+    "path": "\\\\?\\C:\\github\\eco-intent\\chelonia-mydas\\dist\\chelonia-mydas.10d",
+    "sha256": "36fae9b177a832c60df16041261d3a67b619f1c8248b9c3cc4d184f045d67e6d"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 130561,
+      "camera_distance_applied": 4.0294671058654785,
+      "camera_distance_requested": 4.0294671058654785,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.18416500091552734,
+        0.1647999882698059
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "db49e63ce9c6e7816c9a05a448c61bf846257678a0dd13033f0b0d456559c86c",
+      "width": 2048
+    },
+    {
+      "bytes": 110695,
+      "camera_distance_applied": 4.0294671058654785,
+      "camera_distance_requested": 4.0294671058654785,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.18416500091552734,
+        0.1647999882698059
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "e988e6fb4686c320717c6373971fe4058dc2dd77c499398e75a33eb1bfccb981",
+      "width": 2048
+    },
+    {
+      "bytes": 117239,
+      "camera_distance_applied": 4.0294671058654785,
+      "camera_distance_requested": 4.0294671058654785,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.18416500091552734,
+        0.1647999882698059
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "b8428f8633cca833e479d760b2579e5b34720f5c3e9f30eaf91d58e03beade12",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "chelonia-mydas",
+  "inspected_by_generator": false
+}
